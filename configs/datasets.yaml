@@ -1,0 +1,18 @@
+# datasets.yaml
+path: E:/Code_save/Python/计算机视觉/YOLOv8-Campus-Traffic-Detection-Counting/datasets  # 数据集根目录
+train: images/train #训练集路径
+val: images/val  # 验证集路径
+test: images/val  # 测试集路径
+
+# 类别信息
+names:
+  0: person
+  1: car
+#  2: bus
+#  3: truck
+#  4: bicycle
+#  5: motorcycle
+  # 根据你的实际数据集类别进行修改
+
+# 数据集统计信息（可选）
+nc: 2  # 类别数量
