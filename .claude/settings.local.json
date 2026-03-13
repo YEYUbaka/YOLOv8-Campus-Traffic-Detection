@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(cd \"E:\\\\Code_save\\\\Python\\\\计算机视觉\\\\YOLOv8-Campus-Traffic-Detection-Counting\" && gh repo create YEYUbaka/YOLOv8-Campus-Traffic-Detection --public --source=. --remote=origin --push)",
-      "Bash(ssh -T git@github.com)"
-    ]
-  }
-}
